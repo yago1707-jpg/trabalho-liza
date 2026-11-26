@@ -12,7 +12,8 @@ trabalho-liza/
 │   └── script.js
 ├── tests/k6/
 │   ├── load_test.js       # teste de carga
-│   └── stress_test.js     # teste de estresse
+│   ├── stress_test.js     # teste de estresse
+│   └── integration_test.js # teste de integração
 ├── resultados/            # prints do terminal e do Grafana
 └── README.md
 ```

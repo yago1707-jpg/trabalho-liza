@@ -76,5 +76,11 @@ function renderizar() {
   const pendentes = tarefas.filter((t) => !t.concluida).length;
   contador.textContent = `${pendentes} pendente(s) de ${tarefas.length} tarefa(s)`;
 }
+const botaoLimpar = document.getElementById('limpar-concluidas');
+
+botaoLimpar.addEventListener('click', () => {
+  tarefas = tarefas.filter((t) => !t.concluida);
+  renderizar();
+});
 
 renderizar();
